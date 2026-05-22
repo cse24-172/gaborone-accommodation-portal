@@ -1,0 +1,6 @@
+{
+  "name": "Gaborone Accommodation Portal",
+  "description": "Smart student accommodation listing, filtering, simulated deposit payments, reservations, saved search alerts, and chat integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

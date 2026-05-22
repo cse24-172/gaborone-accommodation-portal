@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Styled modern roof and house structure centered in 108x108 -->
+    <!-- Safe-zone centers between x=[21..87] and y=[21..87] (66dp total) -->
+    
+    <!-- Decorative subtle warm glowing sun behind the roof peak -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 72,36 C 72,27.7 65.3,21 57,21 C 53,21 49.4,22.6 46.7,25.1 L 70,48.4 C 71.3,44.9 72,41 72,36 Z"/>
+
+    <!-- Sharp, high-contrast white main building block -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M 32,76 L 32,50 L 54,30 L 76,50 L 76,76 Z" />
+
+    <!-- Contrasting dark entrance doorway -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M 46,76 L 46,60 A 8,8 0 0 1 62,60 L 62,76 Z" />
+        
+    <!-- Tiny golden brass door handle knob -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 49,67 A 1.5,1.5 0 1 0 49,70 A 1.5,1.5 0 1 0 49,67" />
+
+    <!-- Modern circular skylight window -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M 54,40 A 6,6 0 1 0 54,52 A 6,6 0 1 0 54,40" />
+        
+    <!-- Stylized structural cloud line below icon base -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#33FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 24,84 L 84,84" />
+</vector>
